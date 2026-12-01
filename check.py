@@ -1,8 +1,9 @@
-from engine import code_generator
-
-inputh = [1,2,3]#input czlowieka
-code = code_generator()
-for i in inputh:
-    for x in range(6):
-        if code[x] == i:
-            break
+def check(answer, code):
+    f = [0]*5
+    for i in range(len(answer)):
+        if(answer[i] in code):
+            if(answer[i] == code[i]):
+                f[i] += 2
+            else:
+                f[i] += 1
+    return f
