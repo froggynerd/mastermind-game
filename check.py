@@ -1,5 +1,5 @@
 def check(answer, code):
-    f = [0]*5
+    f = [0]*4
     for i in range(len(answer)):
         if(answer[i] in code):
             if(answer[i] == code[i]):
